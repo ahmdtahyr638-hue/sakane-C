@@ -1,0 +1,21 @@
+{
+  "short_name": "SakaneDash",
+  "name": "Bayti Sakane C - Dashboard",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./icon-large.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "./dashboard.html",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "theme_color": "#2196F3",
+  "scope": "./"
+}
